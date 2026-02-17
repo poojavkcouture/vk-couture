@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "name": "Semi Gadwal Saree",
+    "price": 2799,
+    "code": "SG01",
+    "category": "semi-gadwal",
+    "stock": 0,
+    "images": [
+      "assets/images/sg01.jpg"
+    ],
+    "description": "Beautiful handloom Semi Gadwal saree with traditional zari border."
+  },
+
+  {
+    "id": 2,
+    "name": "Soft Silk Saree",
+    "price": 2599,
+    "code": "SS01",
+    "category": "soft-silk",
+    "stock": 1,
+    "images": [
+      "assets/images/sg01.jpg",
+      "assets/images/sg01.jpg",
+      "assets/images/sg01.jpg"
+    ],
+    "description": "Beautiful handloom Semi Gadwal saree with traditional zari border."
+  },
+
+  {
+    "id": 3,
+    "name": "Semi Gadwal Saree",
+    "price": 799,
+    "code": "SG02",
+    "category": "semi-gadwal",
+    "stock": 1,
+    "images": [
+      "assets/images/sg01.jpg"
+    ],
+    "description": "Beautiful handloom Semi Gadwal saree with traditional zari border."
+  },
+
+  {
+    "id": 4,
+    "name": "Semi Gadwal Saree",
+    "price": 279,
+    "code": "SG03",
+    "category": "semi-gadwal",
+    "stock": 1,
+    "images": [
+      "assets/images/sg01.jpg"
+    ],
+    "description": "Beautiful handloom Semi Gadwal saree with traditional zari border."
+  }
+]

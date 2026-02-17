@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collections | VK_couture</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">
+        <h1>VK_couture</h1>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="collections.html">Collections</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <section class="page-title">
+    <h2>Saree Collections</h2>
+    <p>Handpicked sarees curated with care</p>
+  </section>
+
+  <!-- Search -->
+  <div class="search-container">
+    <input type="text" 
+           id="searchInput" 
+           placeholder="Search sarees..."
+           onkeyup="searchProducts()">
+  </div>
+
+  <!-- No Results -->
+  <p id="noResults" class="no-results" style="display:none;">
+    No products found
+  </p>
+
+  <!-- Category Tabs -->
+  <div class="category-scroll">
+    <div class="category-tabs">
+      <button class="active" onclick="setCategory('all', this)">All</button>
+      <button onclick="setCategory('semi-gadwal', this)">Semi Gadwal</button>
+      <button onclick="setCategory('soft-silk', this)">Soft Silk</button>
+      <button onclick="setCategory('silk-sarees', this)">Silk Sarees</button>
+    </div>
+  </div>
+
+  <!-- Dynamic Product Grid -->
+  <section class="featured">
+    <div class="product-grid">
+      <div class="products"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <h3>VK_couture</h3>
+      <p>Elegant sarees curated with care</p>
+      <p>© 2026 VK_couture</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

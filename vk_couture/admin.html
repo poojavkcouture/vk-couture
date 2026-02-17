@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>VK_couture Admin</title>
+  <style>
+    body { font-family: Arial; padding: 20px; }
+    input, select { margin: 5px 0; padding: 5px; width: 250px; }
+    button { padding: 6px 10px; margin-top: 10px; }
+    .product-item { margin: 10px 0; }
+  </style>
+</head>
+<body>
+
+<h2>VK_couture Admin Panel</h2>
+
+<h3>Add / Edit Product</h3>
+
+
+<input type="text" id="id" placeholder="Product ID"><br>
+<input type="text" id="name" placeholder="Product Name"><br>
+<input type="text" id="code" placeholder="Product Code"><br>
+<input type="number" id="price" placeholder="Price"><br>
+
+<input type="text" id="image" placeholder="Image path (assets/images/xx.jpg)" oninput="previewImage()"><br>
+
+<img id="imagePreview" src="" style="width:150px; display:none; margin:10px 0;"><br>
+
+<select id="category">
+  <option value="">Select Category</option>
+  <option value="semi-gadwal">Semi Gadwal</option>
+  <option value="soft-silk">Soft Silk</option>
+  <option value="silk-sarees">Silk Sarees</option>
+</select><br>
+
+<select id="stock">
+  <option value="">Select Stock</option>
+  <option value="1">In Stock</option>
+  <option value="0">Out of Stock</option>
+</select><br>
+
+<textarea id="description" placeholder="Product Description" style="width:250px; height:80px; margin:5px 0;"></textarea><br>
+
+<button onclick="addProduct()">Add Product</button>
+
+<hr>
+
+<h3>All Products</h3>
+<div id="productList"></div>
+
+<script src="js/admin.js"></script>
+
+</body>
+</html>
